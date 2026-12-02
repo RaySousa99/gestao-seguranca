@@ -9,6 +9,7 @@
     "build": "vite build",
     "build:arquivo": "vite build --mode arquivo",
     "build:demonstracao": "vite build --mode demonstracao",
+    "build:pages": "vite build --mode demonstracao && node -e \"const fs=require('fs');fs.copyFileSync('dist-demonstracao/index.html','docs/index.html')\"",
     "preview": "vite preview",
     "test": "vitest run",
     "test:banco": "vitest run tests/integracao.test.js"

@@ -6,6 +6,8 @@ Sistema de gestão operacional para **empresas de segurança privada**: funcion�
 
 ![Capa do Gestão de Segurança](docs/img/capa.webp)
 
+**[Ver a demonstração online](https://raysousa99.github.io/gestao-seguranca/)**: abre com a empresa fictícia Vigilância Guardião Ltda.; os dados ficam só no seu navegador.
+
 **Versão 0.7.1** · React + Vite · Supabase (PostgreSQL com Row Level Security) · PWA · instaladores .exe (Windows) e .apk (Android)
 
 ## Destaques
@@ -19,6 +21,17 @@ Sistema de gestão operacional para **empresas de segurança privada**: funcion�
 
 ![Escalas no computador e no celular](docs/img/escalas.webp)
 ![Telas do sistema por dentro](docs/img/telas.webp)
+
+## Telas
+
+| | |
+|---|---|
+| ![Painel principal](docs/img/telas/01-painel-principal.webp) Painel principal | ![Funcionários](docs/img/telas/02-funcionarios.webp) Funcionários |
+| ![Ficha do funcionário](docs/img/telas/03-ficha-do-funcionario.webp) Ficha do funcionário | ![Escalas](docs/img/telas/04-escalas-calendario.webp) Escalas |
+| ![Posto e uniformes](docs/img/telas/05-posto-e-uniformes.webp) Posto e uniformes | ![Horas trabalhadas](docs/img/telas/06-horas-trabalhadas.webp) Horas trabalhadas |
+| ![Férias](docs/img/telas/07-controle-de-ferias.webp) Controle de férias | ![CNV](docs/img/telas/08-controle-de-cnv.webp) Controle de CNV |
+| ![Relatórios](docs/img/telas/09-relatorios.webp) Relatórios | ![Tema escuro](docs/img/telas/10-painel-tema-escuro.webp) Tema escuro |
+| ![Painel no celular](docs/img/telas/11-celular-painel.webp) Painel no celular | ![Escalas no celular](docs/img/telas/12-celular-escalas.webp) Escalas no celular |
 
 ## O que o sistema faz
 
@@ -75,6 +88,7 @@ As permissões são garantidas **no banco de dados** (Row Level Security), não 
 |---|---|
 | `npm test` | Roda os testes automáticos das regras (horas, extras, conflitos, CNV, ASO, férias, CPF) |
 | `npm run test:banco` | Testes de integração com PostgreSQL real (exige `TEST_DATABASE_URL`; usado no desenvolvimento) |
+| `npm run build:pages` | Gera a demonstração online em `docs/index.html` (publicada pelo GitHub Pages) |
 | `npm run build:demonstracao` | Arquivo único em modo demonstração (sem login, dados no navegador) |
 | `npm run build` | Gera a versão de produção na pasta `dist/` (pode ser publicada na internet e instalada no celular como aplicativo) |
 | `npm run build:arquivo` | Gera um **único arquivo HTML** em `dist-arquivo/`, que abre com dois cliques |
