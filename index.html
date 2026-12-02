@@ -14,5 +14,11 @@
 <body>
   <div id="root"></div>
   <script type="module" src="/src/main.jsx"></script>
+  <script>
+    /* Se o GitHub Pages estiver publicando a raiz do repositório (código-fonte),
+       abre a demonstração já compilada que fica em docs/. Na versão compilada
+       a linha de /src/main.jsx não existe, então nada acontece. */
+    if (location.hostname.endsWith("github.io") && document.querySelector('script[src="/src/main.jsx"]')) location.replace("./docs/");
+  </script>
 </body>
 </html>
