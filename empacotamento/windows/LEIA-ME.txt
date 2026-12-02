@@ -1,0 +1,46 @@
+﻿==================================================================
+  GESTÃO DE SEGURANÇA — instruções de uso (Windows)
+==================================================================
+
+COMO ABRIR
+  Clique no atalho "Gestão de Segurança" na área de trabalho ou no
+  Menu Iniciar. O sistema abre em uma janela própria.
+
+  Na primeira vez, entre COM INTERNET usando seu e-mail e senha.
+  Depois disso ele funciona também sem internet.
+
+O "SERVIDOR" É AUTOMÁTICO
+  Você não precisa ligar nada. Ao abrir o atalho, o programa liga
+  sozinho um servidor interno (só dentro deste computador) e abre a
+  janela. Ao fechar a janela, ele desliga sozinho em alguns segundos.
+
+SEM INTERNET
+  - O topo da tela mostra "Offline". Use normalmente.
+  - Quando a internet voltar, as alterações são enviadas sozinhas e
+    o indicador muda para "Sincronizado".
+
+SE APARECER "Não consigo chegar a esta página"
+  1. Feche a janela.
+  2. Espere uns 10 segundos.
+  3. Abra de novo pelo atalho.
+  Se continuar, reinicie o computador e abra novamente.
+
+SE O WINDOWS AVISAR "O Windows protegeu o computador"
+  Clique em "Mais informações" e depois em "Executar assim mesmo".
+  O aviso aparece porque o programa é de uso pessoal e não tem
+  certificado pago da Microsoft.
+
+ONDE FICAM OS DADOS NESTE PC
+  %LOCALAPPDATA%\GestaoSeguranca
+  (os dados principais ficam também no banco online)
+
+ANTES DE DESINSTALAR OU FORMATAR
+  Abra o sistema com internet e confira se está "Sincronizado".
+
+ATUALIZAR PARA UMA VERSÃO NOVA
+  Rode o novo instalador por cima. Seus dados são mantidos.
+
+DESINSTALAR
+  Configurações do Windows > Aplicativos > Gestão de Segurança >
+  Desinstalar.
+==================================================================

@@ -1,0 +1,19 @@
+node_modules
+dist
+dist-arquivo
+.env
+.env.local
+*.log
+.DS_Store
+dist-local
+dist-simulado
+dist-demonstracao
+empacotamento/windows/site
+empacotamento/windows/build
+empacotamento/windows/*.syso
+empacotamento/android/build
+empacotamento/android/assets
+
+# Chaves de assinatura do Android (nunca enviar)
+*.jks
+*.keystore
